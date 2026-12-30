@@ -10,8 +10,13 @@ Inoffizieller Nachbau der Motocross-Piste Wohlen in Hilfikon (AG, Schweiz) für 
 
 ## Stand
 
+Version 3, angepasst an die Piste von 2026:
+
+- Höhen der Piste und der Sprünge aus der Laservermessung vom März 2026. Einzig der zweite Sprung bei der Baumgruppe ist nach Rennvideos um gut 20 cm angepasst.
+- Neue Texturen für Erde, Fahrspur und Wiese.
+
 Die Strecke lädt im Spiel. Sprünge und Rundenzählung sind noch nicht durch Probefahrten getestet.
 
 ## Quellen
 
-Gelände und Luftbild: Bundesamt für Landestopografie swisstopo. Die Banner sind erfunden.
+Gelände (swissALTI3D, swissSURFACE3D 2026) und Luftbild: Bundesamt für Landestopografie swisstopo. Die Texturen für Erde und Wiese sind mit KI (Higgsfield) erstellt. Die Banner sind erfunden.
