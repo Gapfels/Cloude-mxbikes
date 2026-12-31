@@ -1,6 +1,6 @@
 # Motocross Wohlen (Hilfikon) für MX Bikes
 
-Inoffizieller Nachbau der Motocross-Piste Wohlen in Hilfikon (AG, Schweiz) für MX Bikes. Rundenlänge rund 1450 m.
+Inoffizieller Nachbau der Motocross-Piste Wohlen in Hilfikon (AG, Schweiz) für MX Bikes. Rundenlänge rund 1430 m.
 
 ## Installation
 
@@ -8,16 +8,21 @@ Inoffizieller Nachbau der Motocross-Piste Wohlen in Hilfikon (AG, Schweiz) für 
 2. Den Ordner `wohlen_hilfikon` nach `Dokumente\PiBoSo\MX Bikes\mods\tracks\motocross` kopieren.
 3. MX Bikes starten, Testing, "Motocross Wohlen (Hilfikon)" wählen.
 
+Update von einer älteren Version: den alten Ordner ersetzen, danach im Spiel einmal Testing starten und links unten "Reset Track" drücken. Das Spiel merkt sich die Fahrspuren, und die alten passen nicht zur neuen Piste.
+
 ## Stand
 
-Version 4, angepasst an die Piste von 2026:
+Version 6, angepasst an die Piste von 2026:
 
-- Höhen der Piste und der Sprünge aus der Laservermessung vom März 2026. Einzig der zweite Sprung bei der Baumgruppe ist nach Rennvideos um gut 20 cm angepasst.
-- Start an der in den Laserdaten gemessenen Stelle, mit Anfahrt über Wiese und Strasse.
-- Gerade nach dem Hof an die Lage von 2026 angepasst.
-- Fahrbahn nach dem Rennvideo: dunkle, krümelige Erde, helle Fahrstreifen und Rillen.
+- Verlauf, Höhen und Querneigung der Piste aus der Laservermessung vom 20. März 2026, abgeglichen mit einem Luftbild vom Renntag (12. April 2026).
+- Absprünge mit scharfer Kante statt abgerundet. Das Geländeraster ist dafür viermal feiner geworden (12.5 cm statt 50 cm).
+- Spurrillen in den Kurven, Längsrillen auf den Geraden, Brems- und Beschleunigungswellen, lockere Erde am Rand. Vorbild sind Onboard-Videos vom Renntag. Die Laservermessung zeigt die frisch abgezogene Piste, darum sind Lage und Tiefe der Rillen nachempfunden und nicht gemessen.
+- Hof mit den Gebäuden, die dort wirklich stehen (Umriss und Höhe aus der Laservermessung), dazu Tank, Säcke, Kabelrollen und Anhänger.
+- Farbe der Erde nach dem Luftbild vom Renntag, mit Krümeln, Schollen und hellen Steinen.
+- Echtes Gelände bis rund 500 m um die Piste, dahinter Hügel. Das Spiel zeichnet nur 1000 m weit, darum war in älteren Versionen am Horizont stellenweise ein weisser Streifen zu sehen. Der ist weg.
+- Startplatz näher am Gatter, damit die Aussenkamera nicht in der Startwand steckt.
 
-Die Strecke lädt im Spiel. Sprünge und Rundenzählung sind noch nicht durch Probefahrten getestet.
+Im Spiel getestet: Ein Autopilot fährt ab dem Startgatter eine ganze Runde ohne Sturz.
 
 ## Quellen
 
