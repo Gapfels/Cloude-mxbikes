@@ -12,11 +12,11 @@ Update von einer älteren Version: den alten Ordner ersetzen, danach im Spiel ei
 
 ## Stand
 
-Version 6, angepasst an die Piste von 2026:
+Version 7, angepasst an die Piste von 2026. Neu gegenüber Version 6: weniger, dafür tiefere und breitere Spuren in den Kurven, und der grosse Stall steht am richtigen Ort.
 
 - Verlauf, Höhen und Querneigung der Piste aus der Laservermessung vom 20. März 2026, abgeglichen mit einem Luftbild vom Renntag (12. April 2026).
 - Absprünge mit scharfer Kante statt abgerundet. Das Geländeraster ist dafür viermal feiner geworden (12.5 cm statt 50 cm).
-- Spurrillen in den Kurven, Längsrillen auf den Geraden, Brems- und Beschleunigungswellen, lockere Erde am Rand. Vorbild sind Onboard-Videos vom Renntag. Die Laservermessung zeigt die frisch abgezogene Piste, darum sind Lage und Tiefe der Rillen nachempfunden und nicht gemessen.
+- Spurrillen in den Kurven (2 bis 3 pro Kurve, 22 bis 32 cm tief, 54 bis 68 cm breit), Längsrillen auf den Geraden, Brems- und Beschleunigungswellen, lockere Erde am Rand. Vorbild sind Onboard-Videos vom Renntag. Die Laservermessung zeigt die frisch abgezogene Piste, darum sind Lage und Tiefe der Rillen nachempfunden und nicht gemessen.
 - Hof mit den Gebäuden, die dort wirklich stehen (Umriss und Höhe aus der Laservermessung), dazu Tank, Säcke, Kabelrollen und Anhänger.
 - Farbe der Erde nach dem Luftbild vom Renntag, mit Krümeln, Schollen und hellen Steinen.
 - Echtes Gelände bis rund 500 m um die Piste, dahinter Hügel. Das Spiel zeichnet nur 1000 m weit, darum war in älteren Versionen am Horizont stellenweise ein weisser Streifen zu sehen. Der ist weg.
